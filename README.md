@@ -1,6 +1,6 @@
 # AI Resume-JD Matcher
 
-> 🚀 **Live Demo:** [resume-matcher-nurbolsultanov.streamlit.app](https://resume-matcher-nurbolsultanov.streamlit.app/)
+> 🚀 **Live Demo:** [resume-matcher-nurbolsultanov.streamlit.app](https://resume-job-description-matcher-o7xk.onrender.com/)
 
 A Streamlit web app that analyzes resume-JD fit using Claude AI and semantic search. Upload up to 3 resumes, paste a job description, and get actionable analysis across 4 tools.
 
@@ -70,7 +70,7 @@ A Streamlit web app that analyzes resume-JD fit using Claude AI and semantic sea
 
 - **Python 3.11+**
 - **[Streamlit](https://streamlit.io)** — UI
-- **[Anthropic Claude](https://anthropic.com)** — AI analysis and generation
+- **[GEMINI API KEY](https://aistudio.google.com/docs/api-key?utm_source=google&utm_medium=cpc&utm_campaign=Cloud-SS-DR-AIS-FY26-global-gsem-1713578&utm_content=text-ad&utm_term=KW_gemini%20api%20key&gad_source=1&gad_campaignid=23417416052&gbraid=0AAAAACn9t64DVgHkn0fMgEvKkR-kVhb2r&gclid=CjwKCAiAuOnYBhA1EiwAH9Hv_DvbKmxbw_BUT9C4eyj38YZQeYQXE0g1k-yw7shdu2p38EmrpjJOvBoCb7MQAvD_BwE)** — AI analysis and generation
 - **[sentence-transformers](https://www.sbert.net)** — semantic retrieval (`all-MiniLM-L6-v2`)
 - **[pdfplumber](https://github.com/jsvine/pdfplumber)** — PDF parsing
 - **[reportlab](https://www.reportlab.com)** — PDF generation
@@ -92,7 +92,7 @@ pip install -r requirements.txt
 Create `.env`:
 
 ```
-ANTHROPIC_API_KEY=sk-ant-...
+GEMINI_API_KEY=sk-ant-...
 ```
 
 Run:
@@ -118,7 +118,6 @@ pytest tests/ -v
 1. Push repo to GitHub
 2. Go to [share.streamlit.io](https://share.streamlit.io)
 3. Connect repo, set main file: `app.py`
-4. Add `ANTHROPIC_API_KEY` in **Settings → Secrets**
 
 ---
 
@@ -148,13 +147,3 @@ resume-matcher/
 - Each analysis uses ~2-5K tokens (~$0.01-0.05 per run)
 
 ---
-
-## About
-
-Built by **Nurbol Sultanov** — Data Analyst in Los Angeles.
-
-[LinkedIn](https://linkedin.com/in/nurbolsultanov) · [GitHub](https://github.com/nurbolsultanov) · [Tableau](https://public.tableau.com/app/profile/nurbol.sultanov)
-
-## License
-
-MIT
