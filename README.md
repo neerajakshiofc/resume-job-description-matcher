@@ -1,6 +1,6 @@
 # AI Resume-JD Matcher
 
-> 🚀 **Live Demo:** [resume-matcher-nurbolsultanov.streamlit.app](https://resume-job-description-matcher-o7xk.onrender.com/)
+> 🚀 **Live Demo:** [resume-matcher-nurbolsultanov.streamlit.app](https://resume-job-description-matcher-o7xk.onrender.com/) (https://settings-8krufmqm9wjttpxehvgb4u.streamlit.app/)
 
 A Streamlit web app that analyzes resume-JD fit using Claude AI and semantic search. Upload up to 3 resumes, paste a job description, and get actionable analysis across 4 tools.
 
