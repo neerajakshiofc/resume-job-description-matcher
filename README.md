@@ -138,12 +138,3 @@ resume-matcher/
 ```
 
 ---
-
-## Limitations
-
-- Match score reflects language overlap, not hiring probability
-- Plain single-column PDFs parse best — heavy formatting loses ordering
-- English only
-- Each analysis uses ~2-5K tokens (~$0.01-0.05 per run)
-
----
