@@ -81,7 +81,7 @@ A Streamlit web app that analyzes resume-JD fit using Claude AI and semantic sea
 ## Setup
 
 ```bash
-git clone https://github.com/nurbolsultanov/resume-matcher.git
+git clone https://github.com/neerajakshiofc/resume-job-description-matcher.git
 cd resume-matcher
 python -m venv venv
 venv\Scripts\activate        # Windows
